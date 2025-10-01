@@ -1,0 +1,5 @@
+{
+  "name": "A Priori Data Analytics Platform",
+  "description": "An internal, chat-based platform for A Priori consultants to analyze economic data, identify trends, and derive business insights using AI.",
+  "requestFramePermissions": []
+}
